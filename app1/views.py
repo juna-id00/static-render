@@ -6,11 +6,11 @@ from django.template.context_processors import request
 def home(request):
     return HttpResponse("hello")
 
-def login(request):
+def log(request):
     return render(request,'login.html')
 def index(request):
     return render(request,'index.html')
-def register(request):
+def reg(request):
     return render(request,'register.html')
 def nav_bar(request):
     return render(request,'nav_bar.html')

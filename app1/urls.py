@@ -21,9 +21,9 @@ from . import views
 
 urlpatterns = [
     path("he",views.home),
-    path("login",views.login),
+    path("login",views.log,name='login'),
     path("ind",views.index),
-    path("signup",views.register),
-    path("flipkart",views.nav_bar),
+    path("signup",views.reg,name='regi'),
+    path("flipkart",views.nav_bar, name='flip'),
     path("eg",views.example)
 ]
